@@ -1,0 +1,357 @@
+question,expected_answer,actual_answer,similarity
+Which courses can I take first semester?,"You can take CET 1100, CET 1111, CET 1120, CET 1150, ENG 1101, MAT 1275.","In the first semester, you can take the following courses:
+
+1. CET 1100 (2 credits)
+2. CET 1111 (3 credits) - Prerequisite or corequisite is CET 1100
+3. CET 1120 (1 credit)
+4. CET 1150 (3 credits) - Prerequisite or corequisite is MAT 1275
+5. MAT 1275 (4 credits)
+6. ENG 1101 (3 credits) - Prerequisite is English Composition 1
+
+Ensure you meet the prerequisites and corequisites when selecting your courses.",0.59770143950832
+Can I take CET1100 after completing ENG1101?,"Yes, you can take CET 1100 after completing ENG 1101 because CET 1100 requires no prerequisite.","Yes, you can take CET 1100 after completing ENG 1101. There are no prerequisites for CET 1100 that require you to have completed any specific courses, so you are eligible to enroll in CET 1100.",0.6812012094229561
+What courses should I take after CET1111??,"CET 1120 (1 credit), CET 1150 (3 credits), CET 1211 (2 credits), MAT 1375 (4 credits), ENG 1121 (3 credits).","To determine which courses you can take after completing CET 1111, we need to consider the prerequisites and corequisites for the next set of courses. Since you've completed CET 1111, you can take the following courses:
+
+1. **CET 1120** - This course does not have any prerequisites other than CET 1111.
+2. **CET 1100** - If you haven't taken it yet, you can take this course as it is equivalent to EMT 1130.
+3. **CET 1150** - If you haven't taken it yet, you can take this course as it is equivalent to EMT 1150.
+4. **CET 1211** - You can take this course if you have completed MAT 1275, as it requires MAT 1275 as a prerequisite or corequisite.
+
+If you have completed any other courses or have specific courses in mind, please let me know, and I can provide further guidance.",0.21588259179641253
+Can I overload credits this semester?, It's best to consult with your academic advisor or the registrar's office at your institution to understand the specific requirements and process for requesting a credit overload.,"I don't have access to specific policies regarding credit overloads at your institution. Typically, the ability to overload credits depends on your school's policies, your academic standing, and approval from your academic advisor or department. I recommend checking your institution's guidelines or speaking with your academic advisor to determine if you can overload credits this semester.",0.6123724356957944
+I just completed CET1111 and MAT1275. What courses should I register for next semester?,"Based on the courses you've completed (CET 1111 and MAT 1275), you can consider registering for the following courses next semester: CET 1120 (1 credit) if you haven't taken it yet, CET 1150 (3 credits), CET 1211 (2 credits), MAT 1375 (4 credits), ENG 1101 (3 credits).","Based on the courses you've completed (CET 1111 and MAT 1275), you can register for the following courses next semester:
+
+1. **CET 1150** - Since you have completed CET 1111, you can take this course.
+2. **CET 1120** - This course does not have any prerequisites other than CET 1111.
+3. **CET 1100** - This course is equivalent to EMT 1130, which you haven't taken yet.
+4. **ENG 1101** - If you haven't taken this course yet, it's a general education requirement.
+
+These courses will help you progress in your program while meeting the prerequisites for future courses.",0.6735576052968202
+Can I take CET2305 if I haven’t finished CET1150 yet?,"No you can  not take CET2350 before taing CET1150 because CET1150 is prerequisite of CET1250, and CET1250 is prerequisite of CET2350. Since you havent completed CET1150, I assume you have not finished CET2350 as well, therefore you cant not take CET2350.","I apologize for the confusion earlier. Based on the information provided, there is no mention of a course named CET 2305 or its prerequisites. Therefore, I cannot determine if CET 1150 is a prerequisite for CET 2305. If you have specific course details or prerequisites, please provide them, or you may need to consult your academic advisor or the course catalog for accurate information.",0.19714805534881857
+I registered late and some CET classes are full. What can I do?,Talk to your advisor.,"If some CET classes are full, here are a few steps you can take:
+
+1. **Waitlist**: Check if the classes have a waitlist option and add your name to it. Keep an eye on your status in case a spot opens up.
+
+2. **Alternative Courses**: Look for other courses that fit your schedule and fulfill your degree requirements. Consider taking general education courses or electives that don't have prerequisites you haven't met.
+
+3. **Prerequisite and Corequisite Classes**: Focus on completing any remaining prerequisites or corequisites for future courses. This will help you stay on track for upcoming semesters.
+
+4. **Consult Your Advisor**: Contact your academic advisor for advice. They may have insights or suggestions for alternative courses or strategies to keep you on track.
+
+5. **Plan Ahead**: Use this opportunity to plan your future semesters carefully, ensuring you can enroll in required courses when they become available.
+
+If you let me know which courses you've completed so far, I can help you identify which courses you can take next based on the prerequisites and corequisites.",0.27414699743097226
+I failed CET2450. Can I still register for upper-level CET classes?,CET2450 is not prerequired for any higher level CET classes so even  if you failed this class you can still take upper level CET classes.,"If you failed CET 2450, you will not be able to register for CET 2455 or CET 2461, as CET 2450 is a prerequisite for these courses. However, you may still be eligible to register for other upper-level CET classes that do not require CET 2450 as a prerequisite.
+
+To provide more specific guidance, please let me know which upper-level CET classes you are interested in, and I can check their prerequisites for you.",0.5921565254637922
+"The courses of the CET department have been changed to EMT to CET. I have failed in EMT1255, which class I should take as an equivalent class to EMT 1255.","If you failed EMT 1255, you should take CET 2350, as EMT 1255 is equivalent to CET 2350.","If you failed EMT 1255, you should take CET 2350 as the equivalent class.",0.8504200642707611
+"I have completed CET1111, CET1150, and ENG1101. What courses can I take next?","You can take CET 1100, CET 1120, MAT 1275, CET 1211, CET 1250 in the next semester.","Based on the courses you've completed (CET 1111, CET 1150, and ENG 1101), you can take the following courses next:
+
+1. **CET 1120** - Since you have completed CET 1111.
+2. **CET 1100** - Since you have completed CET 1111.
+3. **MAT 1375** - The next math course after completing the prerequisite math course.
+4. **ENG 1121** - The next English course after ENG 1101.
+
+These courses do not have prerequisites that you haven't already completed.",0.5585126135751515
+Can you list all prerequisites and corequisites for CET 3615?,"Prerequisites of CET 3615 are MAT 1575, CET 3525, PHY 1434 or PHY 1442.","I apologize for the confusion earlier. The course CET 3615 is not listed in the provided dataset, so I do not have information about its prerequisites and corequisites. If you have any other questions or need information on other courses, please let me know!",0.15748519708717804
+Which general education courses are required for graduation?,"For degree in Computer Engineering Technology (CET), the General Education requirements typically include courses in English, Mathematics, and Flex Core electives. Here are the general education courses you need to complete:
+ENG 1101 (3 credits), ENG 1121 (3 credits), MAT 1275 (4 credits), Flex Core 1 (3 credits), Flex Core 2 (3 credits), Flex core 2, Flex core 4, MAT 1375 (4 credits), MAT 1475 (4 credits), PHY 1433(4 credits), MAT 2680, MAT 2580, ID Course.","The general education courses required for graduation, based on the provided curriculum, include:
+
+1. **ENG 1101** - English Composition 1
+2. **ENG 1121** - Next English course after ENG 1101
+3. **MAT 1275** - Mathematics course
+4. **MAT 1375** - Next math course after MAT 1275
+5. **MAT 1575** - Next math course after MAT 1375
+6. **MAT 2680** - Next math course after MAT 1575
+7. **PHY 1434** - Physics course
+8. **COM 1330** - Communication course
+9. **Flex Core 1** - General education elective
+10. **Flex Core 3** - General education elective
+
+These courses fulfill the general education requirements, including English, mathematics, science, and electives.",0.5054170714055646
+How many credits can I take if I want to overload?,"Generally, students are allowed to take a standard full-time course load, which is often around 12-18 credits per semester. To find out the specific number of credits you can take when overloading, and the process to request an overload, you should Consult with your Academic Advisor.","The number of credits you can take if you want to overload typically depends on your institution's policies. Generally, students are allowed to take a maximum of 18 credits per semester, but if you wish to take more than that, you would need to seek approval from your academic advisor or the registrar's office. They will consider your academic performance and other factors before granting permission for an overload. Please check with your specific institution for their exact policies and procedures regarding credit overloads.",0.6273401638471792
+Can I take an internship while I'm still completing my last two CET courses?,Yes you can take an internship even if you havent completed last two CET  courses since the internship lasses has no prerequisite.,"Yes, you can usually take an internship while completing your last two CET courses, provided it doesn't conflict with your class schedule and you meet any necessary prerequisites or co-requisites for those courses. It's advisable to consult with your academic advisor to ensure the internship complements your academic and career objectives and to verify that it won't interfere with your course requirements.",0.3291826301817548
+What are the General Education requirements for my AAS degree in CET?,"For an AAS degree in Computer Engineering Technology (CET), the general education requirements are ENG 1101 (3 credits) - English Composition 1, ENG 1121 (3 credits), MAT 1275 (4 credits), MAT 1375 (4 credits) - The next math course after MAT 1275, PHY 1433 (4 credits), Flex Core 1 (3 credits), Flex Core 2 (3 credits), ID Course.","For the AAS degree in Computer Engineering Technology (CET), the General Education requirements typically include courses in English, Mathematics, and Flex Core courses. Based on the provided curriculum, here are the general education courses you need to complete:
+
+1. **English:**
+   - ENG 1101 (3 credits) - English Composition 1
+   - ENG 1121 (3 credits) - Next English course after ENG 1101
+
+2. **Mathematics:**
+   - MAT 1275 (4 credits)
+   - MAT 1375 (4 credits)
+   - MAT 1475 (4 credits)
+
+3. **Flex Core:**
+   - Flex Core 1 (3 credits)
+   - Flex Core 2 (3 credits)
+
+These courses are designed to provide a well-rounded education and are required alongside your major-specific courses in the CET program. Make sure to check with your academic advisor for any updates or additional requirements specific to your institution.",0.7218706135690498
+I transferred from another college and completed Calculus I. Do I need to retake it here?,"Calculus I is equivalent to MAT 1475 at your current institute.  If you have completed Calculus I at another college, you do not need to retake it.","If you have completed Calculus I at another college, you may not need to retake it here, provided that the course is equivalent to MAT 1475 in the Computer Engineering Technology program. You should check with the academic advisor or the registrar's office to confirm the transfer of credits and ensure that it fulfills the program's requirements.",0.5120915564991891
+I'm interested in switching from AAS to BTech after finishing my AAS. What are the requirements?,Talk to your advisor.,"To transition from an Associate in Applied Science (AAS) to a Bachelor of Technology (BTech) in Computer Engineering Technology, you generally need to fulfill the following requirements:
+
+1. **Completion of AAS Degree**: Ensure that you have successfully completed all the courses required for your AAS degree.
+
+2. **General Education Courses**: You may need to complete additional general education courses that are part of the BTech curriculum but not included in the AAS program. This could include advanced mathematics, sciences, and humanities courses.
+
+3. **Core BTech Courses**: You will need to enroll in and complete the core courses specific to the BTech program. These courses are typically more advanced and build upon the foundational knowledge gained during your AAS.
+
+4. **Prerequisites and Corequisites**: Make sure you have completed any necessary prerequisites or corequisites for the BTech courses. This might require taking additional courses if they were not part of your AAS curriculum.
+
+5. **Technical Electives**: The BTech program may require you to take a certain number of technical elective courses, allowing you to focus on specific areas of interest within the field.
+
+6. **Capstone Project**: Many BTech programs include a capstone or senior project, which involves applying your skills and knowledge to a comprehensive engineering problem or project.
+
+7. **Minimum GPA**: Some programs may have a minimum GPA requirement for admission into the BTech program.
+
+8. **Consultation with an Advisor**: It is crucial to meet with an academic advisor to discuss your academic plan and ensure you meet all the necessary requirements for the BTech program.
+
+These requirements can vary depending on the institution, so it's important to check with your specific college or university for detailed information.",0.30178582014172844
+I need help choosing between CET3525 and CET3625 next semester. What should I consider?,"You can not take CET3625 before taking CET3525, so first cosider taking CET3525 then in the next semester take CET3625.","To choose between CET 3525 and CET 3625, consider the following prerequisites and your current course completion:
+
+1. **CET 3525 (4 credits):**
+   - Prerequisite or corequisite: MAT 1575.
+   - Ensure you have completed or are currently enrolled in MAT 1575.
+
+2. **CET 3625 (1 credit):**
+   - Prerequisite: CET 3525.
+   - Prerequisite or corequisite: MAT 2680.
+
+If you haven't taken CET 3525 yet, you should take CET 3525 first, as it is a prerequisite for CET 3625. Additionally, make sure you have completed or are enrolled in MAT 1575 for CET 3525.
+
+If you have already completed CET 3525 and MAT 1575, and are either enrolled in or have completed MAT 2680, you can consider taking CET 3625. Otherwise, focus on completing the prerequisites first.",0.15982488051429805
+"Given my completed courses (CET1111, CET1150, ENG1101), provide a custom-made step-by-step plan for the remaining semesters.","Based on the courses you've completed (CET 1111, CET 1150, ENG 1101), here's a step-by-step plan for the remaining semesters:
+You've already completed first semester.
+Second Semester: CET 1120 (2 credits) - No prerequisites.
+CET 1100 (2 credits) - No prerequisites.
+MAT 1275 (4 credits), ENG 1121 (3 credits), CET 1250(3 credits), CET 1211
+Third Semester: CET 2312 (4 credits) - Prerequisite: CET 1120; Corequisite: PHY 1433.
+CET 2350 (4 credits) - Prerequisite/Corequisite: CET 1250 and MAT 1375.
+CET 2370 (2 credits) - Prerequisite: CET 1250.
+CET 2390 (1 credit) - Prerequisite/Corequisite: CET 2370.
+PHY 1433 (4 credits) - Prerequisite: MAT 1275.
+MAT 1375(4 credits)
+Fourth Semester: CET 2450 (3 credits) - Prerequisite: CET 2350.
+CET 2455 (2 credits) - Prerequisite: CET 2370.
+CET 2461 (2 credits) - Prerequisite/Corequisite: CET 2455, MAT 1475.
+Technical elective, MAT 1475 (4 credits), Flex core  1 (3 credits)
+Fifth Semester: CET 3510 (4 credits) - Prerequisite/Corequisite: CET 2411 and MAT 1575.
+CET 3525 (4 credits) - Prerequisite/Corequisite: MAT 1575.
+MAT 1575 (4 credits) - Prerequisite: MAT 1475.
+PHY 1434 (3 credits), Flex core 2
+Sixth Semester: MAT 2680 (3 credits) - Prerequisite: MAT 1575.
+CET 3615 (4 credits) - Prerequisites: MAT 1575, CET 3525, and PHYS 1434 or PHYS 1442.
+CET 3625 (1 credit) - Prerequisite: CET 3525; Corequisite: MAT 2680.
+CET 3640 (3 credits) - Prerequisites: CET 2411 and CET 3510.
+FLEX CORE 3, COM 1330 (3 credits)
+Seventh Semester: CET 4711 (2 credits) - Prerequisite: CET 3640 and CET 4705.
+MAT 2580 (3 credits) - Prerequisite/Corequisite: MAT 1575.
+CET 4705 (2 credits) - Prerequisite: CET 3625 with a grade of C or better.
+CET 4773 (4 credits) - Prerequisite: CET 3510.
+Technical Elective 1 (4 credits), FLEX CORE 4
+Eighth Semester: Technical Elective 2 (3 credits), CET 4811 (2 credits) - Prerequisites: CET 3640, CET 4711.
+CET 4805 (2 credits) - Prerequisite: CET 4705.
+CET 4864 (4 credits) - Prerequisites: CET 3625, MAT 2580.
+ID Course.","Based on the courses you've completed (CET 1111, CET 1150, ENG 1101), here's a step-by-step plan for the remaining semesters:
+
+### First Semester (Completed)
+- CET 1111
+- CET 1150
+- ENG 1101
+
+### Second Semester
+- CET 1120 (2 credits) - No prerequisites
+- CET 1100 (2 credits) - No prerequisites
+- MAT 1275 (4 credits) - Prerequisite for future math courses
+- ENG 1121 (3 credits) - Next English course after ENG 1101
+
+### Third Semester
+- CET 2312 (4 credits) - Prerequisite: CET 1120; Corequisite: PHY 1433
+- CET 2350 (4 credits) - Prerequisite: CET 1150; Corequisite: MAT 1375
+- CET 2370 (2 credits) - Prerequisite: CET 1150
+- PHY 1433 (4 credits) - Prerequisite: MAT 1275
+
+### Fourth Semester
+- CET 2450 (3 credits) - Prerequisite: CET 2350
+- CET 2455 (2 credits) - Prerequisite: CET 2370
+- CET 2461 (2 credits) - Prerequisite/Corequisite: CET 2455, MAT 1475
+- MAT 1375 (4 credits) - Prerequisite for future math courses
+- Flex Core 2 (3 credits)
+
+### Fifth Semester
+- CET 3510 (4 credits) - Prerequisite: Digital electronics course; Corequisite: CET 2411 or CST 2403 and MAT 1575
+- CET 3525 (4 credits) - Prerequisite/Corequisite: MAT 1575
+- MAT 1575 (4 credits) - Prerequisite: MAT 1475
+- PHY 1434 (3 credits) - No prerequisites
+
+### Sixth Semester
+- MAT 2680 (3 credits) - Prerequisite: MAT 1575
+- CET 3615 (4 credits) - Prerequisites: MAT 1575, CET 3525, and PHYS 1434
+- CET 3625 (1 credit) - Prerequisite: CET 3525; Corequisite: MAT 2680
+- CET 3640 (3 credits) - Prerequisites: CET 2411 and CET 3510
+- Flex Core 3 (3 credits)
+- COM 1330 (3 credits)
+
+### Seventh Semester
+- CET 4711 (2 credits) - Prerequisites: CET 3640 and CET 4705
+- MAT 2580 (3 credits) - Prerequisite/Corequisite: MAT 1575
+- CET 4705 (2 credits) - Prerequisite: CET 3625
+- CET 4773 (4 credits) - Prerequisite: CET 3510
+- Technical Elective 1 (4 credits)
+- Flex Core 4 (3 credits)
+
+### Eighth Semester
+- Technical Elective 2 (3 credits)
+- CET 4811 (2 credits) - Prerequisites: CET 3640, CET 4711
+- CET 4805 (2 credits) - Prerequisite: CET 4705
+- CET 4864 (4 credits) - Prerequisites: CET 3625, MAT 2580
+- ID Course (3 credits)
+
+This plan ensures you meet all prerequisites and corequisites while progressing through the program. Adjustments may be needed based on course availability and personal scheduling preferences.",0.9856355665806229
+"I want to know the courses I can take in the 2nd semester. I've completed CET1120, CET 1150 but I haven't completed all the first-semester courses yet. Can you recommend some courses?","For the 2nd semester, you can take CET 1100, CET 1111, MAT 1275, CET 1250, ENG 1100, Flex Core 1.","Based on the courses you've completed (CET 1120 and CET 1150), you can take the following courses in the second semester:
+
+1. **CET 1100 (2 credits)** - Since you haven't completed this course yet.
+2. **CET 1211 (2 credits)** - You can take this course as you have completed CET 1150. Ensure you have completed or are taking MAT 1275 as a prerequisite/corequisite.
+3. **MAT 1375 (4 credits)** - If you have completed MAT 1275, you can take this next math course.
+4. **ENG 1121 (3 credits)** - If you have completed ENG 1101, you can take this next English course.
+5. **Flex Core 1 (3 credits)** - This is a general education requirement you can take.
+
+These courses align with your current progress and prerequisites.",0.4871080168020649
+"If I want to graduate in six/seven semesters instead of eight, how should I plan my courses?","1st semester: CET 1100, CET 1111, CET 1120, CET 1150, ENG 1100, MAT 1275
+2nd semester: CET 1211, CET 1250, CET 2312, CET 2350, MAT 1375, PHY 1433
+3rd semester: MAT 1475, PHY 1434, CET 2370, CET 2390, CET 2450, Technical Elective
+4th semester: CET 2455, CET 2461, CET 3510, CET 3525, Flex Core 2, MAT 1575
+5th semester: CET 3615, CET 3625, MAT 2680, CET 3640, Flex Core 3, CET 4773
+6th semester: CET 4705, CET 4711, Technical Elective 1, Flex Core 4, ID, MAT 2580, COM 1330
+7th semester: CET 4805, CET 4811, CET 4864, Technical Elective 2, Flex Core 1, ENG 1121","To graduate in six or seven semesters, you'll need to take a heavier course load each semester and possibly utilize summer sessions. Here's a suggested plan, assuming you start from the first semester:
+
+**First Semester:**
+1. CET 1111 (2 cr)
+2. CET 1150 (5 cr)
+3. ENG 1101 (3 cr)
+4. MAT 1275 (4 cr)
+
+**Second Semester:**
+1. CET 1120 (2 cr)
+2. CET 1100 (2 cr)
+3. CET 1211 (2 cr)
+4. MAT 1375 (4 cr)
+5. ENG 1121 (3 cr)
+
+**Third Semester:**
+1. CET 2312 (4 cr)
+2. CET 2350 (4 cr)
+3. CET 2370 (2 cr)
+4. CET 2390 (1 cr)
+5. PHY 1433 (4 cr)
+
+**Fourth Semester:**
+1. CET 2450 (3 cr)
+2. CET 2455 (2 cr)
+3. CET 2461 (2 cr)
+4. MAT 1475 (4 cr)
+5. Flex Core 2 (3 cr)
+
+**Fifth Semester:**
+1. CET 3510 (4 cr)
+2. CET 3525 (4 cr)
+3. MAT 1575 (4 cr)
+4. PHY 1434 (3 cr)
+
+**Sixth Semester:**
+1. MAT 2680 (3 cr)
+2. CET 3615 (4 cr)
+3. CET 3625 (1 cr)
+4. CET 3640 (3 cr)
+5. Flex Core 3 (3 cr)
+6. COM 1330 (3 cr)
+
+**Seventh Semester:**
+1. CET 4711 (2 cr)
+2. MAT 2580 (3 cr)
+3. CET 4705 (2 cr)
+4. CET 4773 (4 cr)
+5. Technical Elective 1 (4 cr)
+6. Flex Core 4 (3 cr)
+
+**If needed, Eighth Semester:**
+1. Technical Elective 2 (3 cr)
+2. CET 4811 (2 cr)
+3. CET 4805 (2 cr)
+4. CET 4864 (4 cr)
+5. ID Course (3 cr)
+
+**Considerations:**
+- Ensure you meet all prerequisites before enrolling in a course.
+- Consider taking summer courses to reduce the regular semester load.
+- Consult with an academic advisor to ensure you meet all graduation requirements and to tailor the plan to your specific needs.",0.5377435680738358
+"My catalog year is 2023, but I took a break. Should I follow the new 2025 curriculum now?",Yes you have to follow 2025 curriculum.,"If your catalog year is 2023, you typically have the option to follow the curriculum from that year. However, if you are returning after the new 2025 curriculum has been implemented, you might be required or given the option to switch to the new curriculum. It's important to check with your academic advisor or the registrar's office to understand your options and any potential impacts on your graduation timeline. They can provide guidance based on your specific circumstances and the policies of your institution.",0.3723088252863993
+List all courses till the eighth semester.,"1st semester: CET 1100, CET 1111, CET 1120, CET 1150, ENG 1100, MAT 1275
+2nd semester: CET 1211, MAT 1375, CET 1250, ENG 1121, PHY 1433
+3rd semester: CET 2312, MAT 1475, PHY 1434, CET 2350, CET 2370, CET 2390
+4th semester: CET 2450, CET 2455, CET 2461, Technical Elective, MAT 1575
+5th semester: Flex Core 1, CET 3510, CET 3525, MAT 2680, ID
+6th semester: Flex Core 2, CET 3615, CET 3625, CET 3640, Technical Elective 1
+7th semester: CET 4705, CET 4711, CET 4773, Flex Core 3, Technical Elective 2
+8th semester: CET 4811, CET 4864, CET 4805, COM 1330, Flex Core 4","Certainly! Here is a detailed list of all courses from the first semester to the eighth semester for the Computer Engineering Technology program:
+
+**First Semester:**
+1. CET 1100 (2 credits)
+2. CET 1111 (3 credits)
+3. CET 1120 (1 credit)
+4. CET 1150 (3 credits)
+5. MAT 1275 (4 credits)
+6. ENG 1101 (3 credits)
+
+**Second Semester:**
+1. CET 1211 (2 credits)
+2. CET 1250 (4 credits)
+3. ENG 1121 (3 credits)
+4. MAT 1375 (4 credits)
+5. Flex Core 1 (3 credits)
+
+**Third Semester:**
+1. CET 2312 (4 credits)
+2. CET 2350 (4 credits)
+3. CET 2370 (2 credits)
+4. CET 2390 (1 credit)
+5. PHY 1433 (4 credits)
+
+**Fourth Semester:**
+1. CET 2450 (3 credits)
+2. CET 2455 (2 credits)
+3. CET 2461 (2 credits)
+4. Technical Elective
+5. MAT 1475 (4 credits)
+6. Flex Core 2 (3 credits)
+
+**Fifth Semester:**
+1. CET 3510 (4 credits)
+2. CET 3525 (4 credits)
+3. MAT 1575 (4 credits)
+4. PHY 1434 (3 credits)
+
+**Sixth Semester:**
+1. MAT 2680 (3 credits)
+2. CET 3615 (4 credits)
+3. CET 3625 (1 credit)
+4. CET 3640 (3 credits)
+5. Flex Core 3 (3 credits)
+6. COM 1330 (3 credits)
+
+**Seventh Semester:**
+1. CET 4711 (2 credits)
+2. MAT 2580 (3 credits)
+3. CET 4705 (2 credits)
+4. CET 4773 (4 credits)
+5. Technical Elective 1 (4 credits)
+6. Flex Core 4
+
+**Eighth Semester:**
+1. Technical Elective 2 (3 credits)
+2. CET 4811 (2 credits)
+3. CET 4805 (2 credits)
+4. CET 4864 (4 credits)
+5. ID Course
+
+This list includes all the courses required from the first to the eighth semester, including prerequisites and corequisites where applicable.",0.5917433637258228
